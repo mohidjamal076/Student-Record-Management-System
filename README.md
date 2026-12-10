@@ -54,10 +54,9 @@ python main.py
 Folder Structure
 
 StudentRecordSystem/
-├── main.py             # Interactive CLI menu, input prompts, and colored output
-├── student.py          # Student class with field validation and serialization
-├── student_manager.py  # StudentManager class for CRUD, JSON I/O, sorting, and reports
+├── main.py             # Interactive CLI menu, input validation, and colored terminal output
+├── student.py          # Student class with private attributes, getters/setters, and JSON helpers
+├── student_manager.py  # StudentManager class for CRUD, JSON persistence, sorting, and reports
 ├── students.json       # Persistent student records (preloaded with sample data)
 ├── report.txt          # Generated summary report with timestamp
 └── README.md           # Project documentation
-
