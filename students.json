@@ -1,0 +1,23 @@
+[
+    {
+        "roll_no": "221333",
+        "name": "Ali Khawaja",
+        "age": 23,
+        "department": "CS",
+        "marks": 85.0
+    },
+    {
+        "roll_no": "221363",
+        "name": "Mohid Jamal",
+        "age": 21,
+        "department": "CS",
+        "marks": 88.0
+    },
+    {
+        "roll_no": "221321",
+        "name": "Hassaan Masood",
+        "age": 23,
+        "department": "Electrical",
+        "marks": 67.0
+    }
+]

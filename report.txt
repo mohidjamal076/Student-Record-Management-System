@@ -1,0 +1,13 @@
+==========================================
+      STUDENT RECORD SUMMARY REPORT       
+==========================================
+Generated On   : 2026-12-10 12:41:20
+Total Students : 3
+
+--- Students by Department ---
+  - CS: 2
+  - Electrical: 1
+
+--- Top Scorer ---
+  Mohid Jamal (Roll No: 221363) - CS | Marks: 88.00
+==========================================
