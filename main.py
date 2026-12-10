@@ -71,9 +71,9 @@ def get_valid_marks(prompt, allow_blank=False):
             return None
         try:
             marks = float(raw)
-            if 15.0 <= marks <= 100.0:
+            if 0.0 <= marks <= 100.0:
                 return marks
-            print_error("Marks must be between 15 and 100.")
+            print_error("Marks must be between 0 and 100.")
         except ValueError:
             print_error("Invalid input. Please enter a numeric value for marks.")
 
